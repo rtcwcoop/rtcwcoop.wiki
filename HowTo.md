@@ -37,6 +37,7 @@ mp_pak1.pk3
 mp_pak2.pk3
 mp_pak3.pk3
 mp_pak4.pk3
+mp_pak5.pk3
 mp_pakmaps0.pk3
 mp_pakmaps1.pk3
 mp_pakmaps2.pk3

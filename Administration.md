@@ -8,6 +8,7 @@ Info about configuration of server Administration for server owners as well as g
 
 ## Cvars available ##
 List of all Admin related cvars:
+
 | **Cvar** | **Default value** | **Explanation** |
 |:---------|:------------------|:----------------|
 | a1\_pass | "none" | Password for level one Admins |

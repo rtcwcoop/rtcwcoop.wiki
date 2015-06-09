@@ -90,5 +90,5 @@ This tutorial is completely basic but often people simply don't know, so in that
 
 As usual, if all else fails visit the forums and we'll go from there on.
 
-  * Forums: http://rtcwcoop.trak.be/forum/index.php
+  * Forums: http://www.rtcwcoop.com/forum/index.php
   * Author: Nate 'L0,
